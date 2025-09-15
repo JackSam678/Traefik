@@ -2297,6 +2297,14 @@ func TestIngressEndpointPublishedService(t *testing.T) {
 				},
 			},
 		},
+		{
+			desc: "Published Service ExternalName",
+			expected: []netv1.IngressLoadBalancerIngress{
+				{
+					HostName: "example.com"
+				},
+			},
+		},
 	}
 
 	for _, test := range testCases {
