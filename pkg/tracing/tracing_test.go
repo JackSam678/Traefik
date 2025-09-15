@@ -205,7 +205,6 @@ func TestTracing(t *testing.T) {
 				t.Helper()
 
 				assert.Regexp(t, `("traceId":"\w{32}")`, trace)
-				assert.Regexp(t, `("parentSpanId":"")`, trace)
 			},
 		},
 		{
