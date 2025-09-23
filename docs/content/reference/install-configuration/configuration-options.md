@@ -316,6 +316,21 @@ THIS FILE MUST NOT BE EDITED BY HAND
 | <a id="providers-http-tls-cert" href="#providers-http-tls-cert" title="#providers-http-tls-cert">providers.http.tls.cert</a> | TLS cert | |
 | <a id="providers-http-tls-insecureskipverify" href="#providers-http-tls-insecureskipverify" title="#providers-http-tls-insecureskipverify">providers.http.tls.insecureskipverify</a> | TLS insecure skip verify | false |
 | <a id="providers-http-tls-key" href="#providers-http-tls-key" title="#providers-http-tls-key">providers.http.tls.key</a> | TLS key | |
+| <a id="providers-knative" href="#providers-knative" title="#providers-knative">providers.knative</a> | Enable Knative backend with default settings. | false |
+| <a id="providers-knative-allowcrossnamespace" href="#providers-knative-allowcrossnamespace" title="#providers-knative-allowcrossnamespace">providers.knative.allowcrossnamespace</a> | Allow cross namespace resource reference. | false |
+| <a id="providers-knative-certauthfilepath" href="#providers-knative-certauthfilepath" title="#providers-knative-certauthfilepath">providers.knative.certauthfilepath</a> | Kubernetes certificate authority file path (not needed for in-cluster client). | |
+| <a id="providers-knative-disablepasshostheaders" href="#providers-knative-disablepasshostheaders" title="#providers-knative-disablepasshostheaders">providers.knative.disablepasshostheaders</a> | Kubernetes disable PassHost Headers. | false |
+| <a id="providers-knative-endpoint" href="#providers-knative-endpoint" title="#providers-knative-endpoint">providers.knative.endpoint</a> | Kubernetes server endpoint (required for external cluster client). | |
+| <a id="providers-knative-entrypoints" href="#providers-knative-entrypoints" title="#providers-knative-entrypoints">providers.knative.entrypoints</a> | Entry points for Knative. (default: ["traefik"]) | |
+| <a id="providers-knative-entrypointsinternal" href="#providers-knative-entrypointsinternal" title="#providers-knative-entrypointsinternal">providers.knative.entrypointsinternal</a> | Entry points for Knative. | |
+| <a id="providers-knative-ingressclass" href="#providers-knative-ingressclass" title="#providers-knative-ingressclass">providers.knative.ingressclass</a> | Value of networking.knative.dev/ingress.class annotation to watch for. | |
+| <a id="providers-knative-labelselector" href="#providers-knative-labelselector" title="#providers-knative-labelselector">providers.knative.labelselector</a> | Kubernetes label selector to use. | |
+| <a id="providers-knative-loadbalancerdomain" href="#providers-knative-loadbalancerdomain" title="#providers-knative-loadbalancerdomain">providers.knative.loadbalancerdomain</a> | set for load-balancer ingress points that are DNS based. | |
+| <a id="providers-knative-loadbalancerdomaininternal" href="#providers-knative-loadbalancerdomaininternal" title="#providers-knative-loadbalancerdomaininternal">providers.knative.loadbalancerdomaininternal</a> | set if there is a cluster-local DNS name to access the Ingress. | |
+| <a id="providers-knative-loadbalancerip" href="#providers-knative-loadbalancerip" title="#providers-knative-loadbalancerip">providers.knative.loadbalancerip</a> | set for load-balancer ingress points that are IP based. | |
+| <a id="providers-knative-namespaces" href="#providers-knative-namespaces" title="#providers-knative-namespaces">providers.knative.namespaces</a> | Kubernetes namespaces. | |
+| <a id="providers-knative-throttleduration" href="#providers-knative-throttleduration" title="#providers-knative-throttleduration">providers.knative.throttleduration</a> | Ingress refresh throttle duration | 0 |
+| <a id="providers-knative-token" href="#providers-knative-token" title="#providers-knative-token">providers.knative.token</a> | Kubernetes bearer token (not needed for in-cluster client). | |
 | <a id="providers-kubernetescrd" href="#providers-kubernetescrd" title="#providers-kubernetescrd">providers.kubernetescrd</a> | Enable Kubernetes backend with default settings. | false |
 | <a id="providers-kubernetescrd-allowcrossnamespace" href="#providers-kubernetescrd-allowcrossnamespace" title="#providers-kubernetescrd-allowcrossnamespace">providers.kubernetescrd.allowcrossnamespace</a> | Allow cross namespace resource reference. | false |
 | <a id="providers-kubernetescrd-allowemptyservices" href="#providers-kubernetescrd-allowemptyservices" title="#providers-kubernetescrd-allowemptyservices">providers.kubernetescrd.allowemptyservices</a> | Allow the creation of services without endpoints. | false |
@@ -480,4 +495,4 @@ THIS FILE MUST NOT BE EDITED BY HAND
 | <a id="tracing-resourceattributes-name" href="#tracing-resourceattributes-name" title="#tracing-resourceattributes-name">tracing.resourceattributes._name_</a> | Defines additional resource attributes (key:value). | |
 | <a id="tracing-safequeryparams" href="#tracing-safequeryparams" title="#tracing-safequeryparams">tracing.safequeryparams</a> | Query params to not redact. | |
 | <a id="tracing-samplerate" href="#tracing-samplerate" title="#tracing-samplerate">tracing.samplerate</a> | Sets the rate between 0.0 and 1.0 of requests to trace. | 1.000000 |
-| <a id="tracing-servicename" href="#tracing-servicename" title="#tracing-servicename">tracing.servicename</a> | Defines the service name resource attribute. | traefik |
+| <a id="tracing-servicename" href="#tracing-servicename" title="#tracing-servicename">tracing.servicename</a> | Sets the name for this service. | traefik |
